@@ -1,27 +1,16 @@
 {
-  "name": "basic-rest-api",
+  "name": "jwt-auth-demo",
   "version": "1.0.0",
-  "description": "Production-ready CRUD REST API for user management using Express.js, MongoDB, and Mongoose.",
+  "description": "JWT Authentication and Authorization backend with a basic UI",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
-  "keywords": [
-    "node",
-    "express",
-    "rest-api",
-    "crud",
-    "uuid",
-    "internship"
-  ],
-  "author": "Pratik",
-  "license": "MIT",
   "dependencies": {
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.10.0",
-    "uuid": "^9.0.1"
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.0",
+    "jsonwebtoken": "^9.0.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.0"
